@@ -1,0 +1,5 @@
+{
+  "name": "Southwark Drain Rescue",
+  "description": "24/7 Emergency Drainage and Plumbing Services in Southwark. Fast response, licensed and insured.",
+  "requestFramePermissions": ["geolocation"]
+}
